@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NeuroFix – Intelligent Computer Troubleshooting System</title>
+    <!-- Google Fonts: Orbitron & Inter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Orbitron:wght@400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="obsidian-theme">
+    <div id="cursor-glow"></div>
+    <div class="background-grid"></div>
+    <div class="particles-container" id="particles"></div>
+
+    <nav class="futuristic-nav">
+        <div class="nav-container">
+            <div class="logo">
+                <span class="logo-icon">⚡</span> NEURO<span class="accent">FIX</span>
+            </div>
+            <button class="nav-toggle" aria-label="Toggle Navigation">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+            <div class="nav-search">
+                <input type="text" id="issue-search" placeholder="SEARCH DIAGNOSTICS...">
+                <div class="search-glow"></div>
+            </div>
+            <div class="nav-links">
+                <a href="#hero" class="nav-link active">SYSTEM</a>
+                <a href="#diagnostics" class="nav-link">DIAGNOSTICS</a>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- HERO SECTION -->
+        <section id="hero" class="hero-section">
+            <div class="hero-content">
+                <div class="hero-status">
+                    <span class="status-dot"></span> SYSTEM: ONLINE
+                </div>
+                <h1 class="glitch-text" data-text="Diagnose. Repair. Optimize.">Diagnose. Repair. Optimize.</h1>
+                <p class="hero-subtitle">An Intelligent Interactive System for Solving Computer Issues</p>
+        </section>
+
+        <div class="hero-visual">
+            <div class="scanning-line"></div>
+            <div class="hologram-circles">
+                <div class="circle c1"></div>
+                <div class="circle c2"></div>
+                <div class="circle c3"></div>
+            </div>
+        </div>
+        </section>
+
+        <!-- DIAGNOSTICS SECTION -->
+        <section id="diagnostics" class="diagnostics-section">
+            <div class="section-header">
+                <h2 class="section-title">SYSTEM DIAGNOSTICS</h2>
+                <div class="category-filters">
+                    <button class="filter-btn active" data-filter="all">ALL</button>
+                    <button class="filter-btn" data-filter="hardware">HARDWARE</button>
+                    <button class="filter-btn" data-filter="software">SOFTWARE</button>
+                    <button class="filter-btn" data-filter="network">NETWORK</button>
+                    <button class="filter-btn" data-filter="peripheral">PERIPHERAL</button>
+                </div>
+            </div>
+
+            <div class="issue-grid" id="issue-grid">
+                <!-- Cards will be injected by JS or hardcoded if needed for initial SEO -->
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="futuristic-footer">
+        <div class="footer-line"></div>
+        <div class="footer-content">
+            <p>SYSTEM ARCHITECTURE DEPLOYED</p>
+            <p class="dev-tag">DEVELOPED BY <span class="accent">ABDULLAH</span></p>
+            <p>© 2026 NEUROFIX INTERACTIVE</p>
+        </div>
+    </footer>
+
+    <!-- SIDE PANEL (HOLOGRAPHIC) -->
+    <aside id="detail-panel" class="holographic-panel">
+        <button class="close-panel">×</button>
+        <div class="panel-content">
+            <!-- Content injected by JS -->
+        </div>
+        <div class="panel-scanner"></div>
+    </aside>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
